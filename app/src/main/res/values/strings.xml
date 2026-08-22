@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Senior Memory</string>
+
+    <string name="grid_size_label">Taille de la grille</string>
+    <string name="grid_size_2x2">2x2</string>
+    <string name="grid_size_3x3">3x3</string>
+    <string name="grid_size_4x4">4x4</string>
+    <string name="grid_size_5x5">5x5</string>
+
+    <string name="duration_label">Durée d\'affichage des lettres</string>
+    <string name="duration_seconds_format">%1$d secondes</string>
+
+    <string name="play_button">Jouer</string>
+    <string name="color_help_label">Aide couleur</string>
+    <string name="player_name_label">Prénom du joueur (optionnel)</string>
+
+    <string name="memorize_instruction">Mémorise les lettres !</string>
+    <string name="question_instruction">Trouve la lettre :</string>
+
+    <string name="result_correct">Bravo !</string>
+    <string name="result_correct_with_name_format">"Bravo %1$s !"</string>
+    <string name="result_correct_subtitle_suffix">" sans défaite !"</string>
+
+    <string name="result_incorrect_title">Perdu</string>
+    <string name="result_incorrect_subtitle">Ce n\'était pas la bonne case !</string>
+
+    <plurals name="win_streak_victories">
+        <item quantity="one">%1$d victoire</item>
+        <item quantity="other">%1$d victoires</item>
+    </plurals>
+</resources>

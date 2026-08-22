@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- "taille2": instruction line size, shared by MEMORIZE line 1
+         ("Mémorise les lettres !"), QUESTION line 1 ("Trouve la lettre :"),
+         and the RESULT phase's personalized subtitle line. -->
+    <dimen name="text_size_secondary">44sp</dimen>
+    <!-- "tailleResultat": very large size for the RESULT phase's
+         "Bravo !" / "Perdu" title line. -->
+    <dimen name="text_size_result">80sp</dimen>
+</resources>

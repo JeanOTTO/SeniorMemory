@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="status_default">#212121</color>
+    <color name="feedback_correct">#2E7D32</color>
+    <color name="feedback_incorrect">#C62828</color>
+
+    <color name="cell_background">#E3F2FD</color>
+    <color name="cell_background_pressed">#BBDEFB</color>
+    <color name="cell_border">#90A4AE</color>
+
+    <color name="cell_background_correct">#C8E6C9</color>
+    <color name="cell_background_incorrect">#FFCDD2</color>
+</resources>
